@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+2:I[9434,["177","static/chunks/app/layout-9720465ee286cf79.js"],"default"]
+3:I[9766,[],""]
+4:I[8924,[],""]
+5:I[2619,["176","static/chunks/176-b06c1d1e6e69b017.js","508","static/chunks/508-89b73da9a5838e8a.js","974","static/chunks/app/page-40c890c963117c8d.js"],""]
+6:I[4198,["176","static/chunks/176-b06c1d1e6e69b017.js","508","static/chunks/508-89b73da9a5838e8a.js","974","static/chunks/app/page-40c890c963117c8d.js"],"default"]
+7:I[1959,[],"ClientPageRoot"]
+8:I[1432,["176","static/chunks/176-b06c1d1e6e69b017.js","508","static/chunks/508-89b73da9a5838e8a.js","720","static/chunks/app/wishlist/page-765cb951534c889c.js"],"default"]
+b:I[4431,[],"OutletBoundary"]
+d:I[5278,[],"AsyncMetadataOutlet"]
+f:I[4431,[],"ViewportBoundary"]
+11:I[4431,[],"MetadataBoundary"]
+12:"$Sreact.suspense"
+14:I[7150,[],""]
+:HL["/loop/_next/static/css/98a564c939c5cd5c.css","style"]
+0:{"P":null,"b":"AssB7xRxfDd5K2-IxUp8Q","p":"/loop","c":["","wishlist",""],"i":false,"f":[[["",{"children":["wishlist",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/loop/_next/static/css/98a564c939c5cd5c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":["$","link",null,{"rel":"stylesheet","href":"/loop/fonts/fonts.css"}]}],["$","body",null,{"children":["$","$L2",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"shell","children":[["$","div",null,{"className":"page-head","children":["$","h1",null,{"children":"Lost the loop"}]}],["$","div",null,{"className":"empty","children":[["$","strong",null,{"children":"This page is gone"}],"The piece may have sold. Have a look at what just dropped.",["$","div",null,{"style":{"marginTop":18},"children":["$","$L5",null,{"href":"/","className":"btn lime","children":"Back home"}]}]]}],["$","$L6",null,{}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],{"children":["wishlist",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"Component":"$8","searchParams":{},"params":{},"promises":["$@9","$@a"]}],null,["$","$Lb",null,{"children":["$Lc",["$","$Ld",null,{"promise":"$@e"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lf",null,{"children":"$L10"}],null],["$","$L11",null,{"children":["$","div",null,{"hidden":true,"children":["$","$12",null,{"fallback":null,"children":"$L13"}]}]}]]}],false]],"m":"$undefined","G":["$14",[]],"s":false,"S":true}
+9:{}
+a:"$0:f:0:1:2:children:2:children:1:props:children:0:props:params"
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+c:null
+e:{"metadata":[["$","title","0",{"children":"LOOP — pre-loved better days"}],["$","meta","1",{"name":"description","content":"LOOP is a pre-loved fashion marketplace: thrift drops, vintage bags, caps, jewelry, shades and belts in EGP."}]],"error":null,"digest":"$undefined"}
+13:"$e:metadata"
